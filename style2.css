@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+   
+
+}
+.ecole{
+    min-height: 150vh;
+    width: 100%;
+    background-color: white;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: 20px;
+}
+.title2{
+    color: rgb(0, 0, 0);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.title2{
+    margin-left: 900px;
+    
+    padding-top: 60px;
+}
+.title3{
+     color: rgb(0, 0, 0);
+    font-size: 70px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 900px;
+    margin-top: 50px;
+}
+.carte1{
+    margin-left: 20px;
+    margin-top: -100px;
+    padding-top: 20px;
+   
+}
+.carte2{
+    margin-left: 100px;
+   
+    
+}
+.vid{
+     margin-left: 20px;
+     margin-top: 20px;
+    
+}
+.ava{
+    margin-left: 850px;
+    margin-top: -450px;
+}

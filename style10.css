@@ -1,0 +1,347 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+   
+
+}
+.header{
+    min-height: 300px;
+    width: 100%;
+    background-image: url(5image\ for\ site.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.header{
+    color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: 900;
+    font-size: 100px;
+}
+.fire{
+    background-color: rgb(255, 183, 0);
+    max-height:200vh; 
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.desc{
+    margin-left: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.title{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(2, 3, 48);
+    font-weight: 700;
+    font-size: 50px;
+    margin-left: 310px;
+    padding-top: 10px;
+    
+    
+    
+}
+.title:hover{
+    color: aliceblue;
+    font-size: 60px;
+    font-weight: 900;
+}
+.number1{
+   
+    padding: 10px;
+    margin-left: 10px;
+    
+}
+
+.number2{
+    margin-left: 800px;
+    margin-top: -250px;
+    text-decoration: none;
+    
+}
+.number3{
+    padding: 20px;
+    margin-left: 5px;
+    margin-top: -250px;
+    justify-content: space-between;
+}
+
+.M2{
+    margin-left:4px;
+}
+.ecole{
+    min-height: 150vh;
+    width: 100%;
+    background-color: white;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: 20px;
+}
+.title2{
+    color: rgb(0, 0, 0);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.title2{
+    margin-left: 900px;
+    
+    padding-top: 60px;
+}
+.title3{
+     color: rgb(0, 0, 0);
+    font-size: 70px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 900px;
+    margin-top: 50px;
+}
+.carte1{
+    margin-left: 20px;
+    margin-top: -100px;
+    padding-top: 20px;
+   
+}
+.carte2{
+    margin-left: 100px;
+   
+    
+}
+.vid{
+     margin-left: 20px;
+     margin-top: 20px;
+    
+}
+.ava{
+    margin-left: 850px;
+    margin-top: -450px;
+}
+.chips{
+   background-image: linear-gradient(white,black,black,black,black,black);
+    min-height: 200vh; 
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+
+.name{
+    color: rgb(238, 6, 6);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+    margin-top: 60px;
+    margin-right: 700px;
+    padding-left: 30px;
+}
+.name:hover{
+    color: red;
+    font-size: 70px;
+}
+.video1{
+    margin-top: 20px;
+}
+.video1 img{
+   margin-left: 65px;
+}
+.chipsou{
+width: 400px;
+padding-bottom: 120px;
+padding-left: 80px;
+
+}
+.chipsou:hover{
+width: 500px;
+padding-left: 10px;
+padding-bottom: 70px;
+}
+.chips2{
+    margin-top: 20px;
+margin-left: 10px;}
+    .video3{
+        margin-left: 20px;
+    }
+
+.parfum{
+     min-height: 100vh;
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: 200px;
+}
+.namep{
+  color: rgb(255, 255, 255);
+   font-family: unset;
+    
+    padding-top: 20px;
+    padding-left: 40px;
+    font-weight: 900;
+    font-size: 100px;
+    margin-left: 400px;
+}
+.name1{
+    margin-left: 450px;
+    
+
+}
+.name3{
+    margin-left: 550px;
+    margin-top: -400px;
+}
+.parfum2{
+    min-height: 160vh;
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+.vid3{
+    margin-top: 50px;
+    margin-left: 150px;
+    width: 100%;
+}
+.jus{
+     min-height: 350vh;
+    width: 100%;
+     background-color: rgba(201, 202, 214, 0.644);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+   
+}
+.fresca{
+    margin-left: 400px;
+    padding-top: 150px;
+   
+}
+.citron{
+   padding-top: 20px;
+   
+}
+
+.citron{
+   margin-left: 52px;
+}
+.citronvid{
+    margin-left: 80px;
+  
+}
+.orangevid{
+    padding-left: 410px;
+    margin-top: -500px;
+}
+.orange{
+    margin-top: 100px;
+    margin-left: 700px;
+}
+
+
+
+
+.jus2{
+     min-height: 100vh;
+    width: 100%;
+     background-color: rgb(0, 0, 1);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.jus2{
+    margin-bottom: 100px;
+}
+.cov1{
+margin-left: 15px;
+ min-height: 100vh;
+    width: 100%;
+     background-color: rgb(0, 0, 1);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.DET{
+    margin-left: 400px;
+    padding-bottom: 100px;
+}
+.detergent{
+     min-height: 250vh;
+    width: 100%;
+      background-color: rgb(5, 20, 46);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: -100px;
+    
+}
+.mighty{
+    width: 600px;
+}
+
+.videodet{
+    margin-left: 260px;
+   padding-top: -300px;
+   padding-bottom: 500px;
+}
+.detfet{
+     margin-left: 615px;
+      margin-top: -800px;
+      margin-bottom: 300px;
+}
+.tableaux{
+      min-height: 900vh;
+    width: 100%;
+     background-color: #c9cad6;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: -100px;
+}
+.tab{
+     color: rgb(238, 6, 6);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+    margin-top: 100px;
+    margin-right: 700px;
+    padding-left: 30px;
+    padding-top: 100px;
+}
+.art{
+    color: black;
+    padding-left: 30px;
+    margin-left: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+.art1{
+    color: rgb(26, 2, 69);
+    padding-left: 30px;
+    margin-left: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.art2{
+    color: black;
+    padding-left: 30px;
+    margin-left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.mestab{
+   margin-top: 100px;
+   margin-left: 15px;
+}
+
+
+
+

@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+   
+
+}
+.chips{
+   background-image: linear-gradient(white,black,black,black,black,black);
+    min-height: 200vh; 
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+
+.name{
+    color: rgb(238, 6, 6);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+    margin-top: 60px;
+    margin-right: 700px;
+    padding-left: 30px;
+}
+.name:hover{
+    color: red;
+    font-size: 70px;
+}
+.video1{
+    margin-top: 20px;
+}
+.video1 img{
+   margin-left: 65px;
+}
+.chipsou{
+width: 400px;
+padding-bottom: 120px;
+padding-left: 80px;
+
+}
+.chipsou:hover{
+width: 500px;
+padding-left: 10px;
+padding-bottom: 70px;
+}
+.chips2{
+    margin-top: 20px;
+margin-left: 10px;}
+    .video3{
+        margin-left: 20px;
+    }
